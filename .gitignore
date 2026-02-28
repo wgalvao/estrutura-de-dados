@@ -1,0 +1,24 @@
+# Executáveis compilados
+*.exe
+*.out
+*.o
+Aula 05/lista
+Aula 06/listaE
+
+# Arquivos de build e temporários
+*.obj
+*.ilk
+*.pdb
+
+# Arquivos específicos excluídos
+LIVECODE.md
+
+# IDE e editores
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

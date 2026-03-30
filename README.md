@@ -25,9 +25,12 @@ Todos os programas estão escritos em **C** e organizados por aula.
 │   ├── listaCircular.c         # Lista circular duplamente encadeada
 │   ├── listaDupla.c            # Lista duplamente encadeada
 │   └── listaDuplaSemDescritor.c
-└── Aula 08/
-    ├── pilhaDinamica.c         # Pilha com alocação dinâmica
-    └── pilhaEstatica.c         # Pilha com alocação estática
+├── Aula 08/
+│   ├── pilhaDinamica.c         # Pilha com alocação dinâmica
+│   └── pilhaEstatica.c         # Pilha com alocação estática
+└── Aula 11/
+    ├── filaDinamica.c          # Fila com alocação dinâmica (lista encadeada)
+    └── filaEstatica.c          # Fila com alocação estática (vetor circular)
 ```
 
 ---
@@ -64,6 +67,10 @@ Lista encadeada com alocação dinâmica de memória. Operações implementadas:
 ### Aula 08 — Pilhas
 - **Pilha Estática** — implementada sobre um vetor de tamanho fixo.
 - **Pilha Dinâmica** — implementada sobre lista encadeada, sem limite de capacidade. Operações `push` e `pop` em O(1).
+
+### Aula 11 — Filas
+- **Fila Estática** — implementada sobre um **vetor circular** com aritmética de módulo, eliminando o desperdício de espaço do início após remoções. Inclui simulação de fila de atendimento com cálculo de tempo médio de espera.
+- **Fila Dinâmica** — implementada sobre lista encadeada com dois ponteiros (`inicio` e `fim`), garantindo `enqueue` e `dequeue` em O(1) sem limite de capacidade. Inclui Busca em Largura (BFS) em grafo como aplicação prática.
 
 ---
 
